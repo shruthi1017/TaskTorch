@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx" 
+            xmlns:fx="http://javafx.com/fxml" 
+            fx:controller="com.tasktorch.controllers.AboutController"
+            fitToWidth="true">
+    
+    <VBox spacing="20" styleClass="vbox-container" style="-fx-padding: 30;">
+        <Label text="About TaskTorch" styleClass="about-title"/>
+        
+        <VBox spacing="15" styleClass="about-section">
+            <Label text="Welcome to TaskTorch!" styleClass="about-subtitle"/>
+            <Label text="TaskTorch is a simple and elegant homework and deadline organizer designed to help you stay on top of your assignments and tasks." 
+                   styleClass="about-text" wrapText="true"/>
+        </VBox>
+        
+        <VBox spacing="10" styleClass="about-section">
+            <Label text="Getting Started" styleClass="about-subtitle"/>
+            <Label text="1. Adding Tasks:" styleClass="about-text" style="-fx-font-weight: bold;"/>
+            <Label text="   • Click the 'Add Task' button in the navigation bar" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Fill in the task details:" 
+                   styleClass="about-list-item"/>
+            <Label text="     - Title: Give your task a descriptive name" 
+                   styleClass="about-list-item"/>
+            <Label text="     - Due Date: Select when the task is due" 
+                   styleClass="about-list-item"/>
+            <Label text="     - Class: Enter or select the course/class name" 
+                   styleClass="about-list-item"/>
+            <Label text="     - Priority: Choose High, Medium, or Low priority" 
+                   styleClass="about-list-item"/>
+            <Label text="     - Status: Set as Not Started, In Progress, or Completed" 
+                   styleClass="about-list-item"/>
+            <Label text="     - Notes: Add any additional details or reminders" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Click 'Save' to add your task" 
+                   styleClass="about-list-item"/>
+        </VBox>
+        
+        <VBox spacing="10" styleClass="about-section">
+            <Label text="2. Viewing Tasks:" styleClass="about-text" style="-fx-font-weight: bold;"/>
+            <Label text="   • Dashboard: See all upcoming tasks due within the next 2 weeks" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Double-click any task in the list to view or edit it" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Calendar View: See your tasks organized by day in a weekly calendar" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Use the Previous/Next Week buttons to navigate through different weeks" 
+                   styleClass="about-list-item"/>
+        </VBox>
+        
+        <VBox spacing="10" styleClass="about-section">
+            <Label text="3. Managing Tasks:" styleClass="about-text" style="-fx-font-weight: bold;"/>
+            <Label text="   • Edit: Double-click a task or click it in the calendar to edit" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Update Status: Change the status as you work on tasks" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Delete: Use the Delete button when editing a task to remove it" 
+                   styleClass="about-list-item"/>
+        </VBox>
+        
+        <VBox spacing="10" styleClass="about-section">
+            <Label text="4. Settings:" styleClass="about-text" style="-fx-font-weight: bold;"/>
+            <Label text="   • Access Settings from the navigation bar" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Configure your theme preferences" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Set up daily reminders" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Choose how many days before a due date you want to be reminded" 
+                   styleClass="about-list-item"/>
+        </VBox>
+        
+        <VBox spacing="10" styleClass="about-section">
+            <Label text="Tips for Success" styleClass="about-subtitle"/>
+            <Label text="   • Add tasks as soon as you receive assignments" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Set accurate due dates to see tasks in the calendar view" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Use priorities to focus on the most important tasks first" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Update task status regularly to track your progress" 
+                   styleClass="about-list-item"/>
+            <Label text="   • Check the Dashboard daily to see what's coming up" 
+                   styleClass="about-list-item"/>
+        </VBox>
+        
+        <HBox spacing="10" alignment="CENTER_RIGHT" styleClass="hbox-container">
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button fx:id="closeButton" text="Close" styleClass="button-primary"/>
+        </HBox>
+    </VBox>
+    
+</ScrollPane>
+

@@ -1,0 +1,6 @@
+taskId,title,dueDate,className,notes,status,priority
+1afca3cc-bdc0-4d99-b8c9-d155a8335daa,Project Demo,2025-11-14,Application Programming,,in_progress,high
+d1b576f4-7318-4b73-b429-4757e71d9c67,Quiz 5,2025-11-21,Application Programing,,pending,medium
+876d3256-96d2-4950-a51b-9aafe273180a,Assignment 3,2025-11-16,Systems Programming,This is for my systems class- need to have enough time to complete the assignment and also troubleshoot.,completed,medium
+f7677d22-a21c-4170-a573-03a95e2e3a0e,Finish reading my book,2025-11-14,Personal,Finding my Way by Malala,pending,low
+ad27eee5-342d-4452-b0fd-5f1b7581bdce,Pick up my mail,2025-11-15,Personal,,pending,low

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx" 
+            xmlns:fx="http://javafx.com/fxml" 
+            fx:controller="com.tasktorch.controllers.DashboardController"
+            >
+    
+    <top>
+        <VBox spacing="10" styleClass="vbox-container">
+            <HBox spacing="10" alignment="CENTER_LEFT" styleClass="hbox-container">
+                <Label text="TaskTorch" styleClass="header-title"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Dashboard" onAction="#refresh"/>
+                <Button text="Calendar View" fx:id="calendarButton"/>
+                <Button text="Add Task" fx:id="addTaskButton"/>
+                <Button text="Settings" fx:id="settingsButton"/>
+                <Button text="About" fx:id="aboutButton"/>
+            </HBox>
+        </VBox>
+    </top>
+    
+    <center>
+        <VBox spacing="10" styleClass="vbox-container">
+            <Label text="Upcoming Tasks" styleClass="section-title"/>
+            <ListView fx:id="upcomingTasksList" onMouseClicked="#handleTaskClick" VBox.vgrow="ALWAYS" styleClass="task-list"/>
+        </VBox>
+    </center>
+    
+</BorderPane>
+

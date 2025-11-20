@@ -1,0 +1,3 @@
+theme=light
+dailyReminder=true
+remindDaysBeforeDue=7

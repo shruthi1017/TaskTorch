@@ -1,0 +1,247 @@
+/* TaskTorch Color Scheme: Purple, Green, and Creme */
+
+.root {
+    -fx-background-color: #FFF8E7; /* Creme background */
+    -fx-font-family: "System";
+}
+
+/* Header and Title Styles */
+.header-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6A1B9A; /* Purple */
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6A1B9A; /* Purple */
+}
+
+.subtitle {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4CAF50; /* Green */
+}
+
+/* Button Styles */
+.button {
+    -fx-background-color: #9C27B0; /* Purple */
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 12px;
+    -fx-padding: 8 16 8 16;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #7B1FA2; /* Darker purple on hover */
+}
+
+.button:pressed {
+    -fx-background-color: #6A1B9A; /* Even darker purple when pressed */
+}
+
+.button-primary {
+    -fx-background-color: #4CAF50; /* Green */
+    -fx-text-fill: #FFFFFF;
+}
+
+.button-primary:hover {
+    -fx-background-color: #45A049; /* Darker green on hover */
+}
+
+.button-danger {
+    -fx-background-color: #E91E63; /* Pink/red for delete */
+    -fx-text-fill: #FFFFFF;
+}
+
+.button-danger:hover {
+    -fx-background-color: #C2185B; /* Darker pink on hover */
+}
+
+/* List View Styles */
+.list-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #9C27B0; /* Purple border */
+    -fx-border-width: 2;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.list-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-padding: 8;
+    -fx-border-color: transparent;
+}
+
+.list-cell:selected {
+    -fx-background-color: #E1BEE7; /* Light purple */
+    -fx-text-fill: #6A1B9A; /* Purple text */
+}
+
+.list-cell:hover {
+    -fx-background-color: #F3E5F5; /* Very light purple */
+}
+
+/* Text Field and Input Styles */
+.text-field, .text-area, .combo-box, .date-picker {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #9C27B0; /* Purple border */
+    -fx-border-width: 1.5;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+    -fx-padding: 5;
+}
+
+.text-field:focused, .text-area:focused, .combo-box:focused, .date-picker:focused {
+    -fx-border-color: #4CAF50; /* Green border when focused */
+    -fx-border-width: 2;
+}
+
+/* Label Styles */
+.label {
+    -fx-text-fill: #424242; /* Dark gray for readability */
+}
+
+.label-header {
+    -fx-text-fill: #6A1B9A; /* Purple */
+    -fx-font-weight: bold;
+}
+
+/* Calendar Grid Styles */
+.calendar-day {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #9C27B0; /* Purple border */
+    -fx-border-width: 1;
+    -fx-padding: 10;
+    -fx-background-radius: 5;
+}
+
+.calendar-day-header {
+    -fx-background-color: #9C27B0; /* Purple background */
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-padding: 8;
+}
+
+.calendar-task {
+    -fx-background-color: #C8E6C9; /* Light green */
+    -fx-text-fill: #2E7D32; /* Dark green text */
+    -fx-padding: 4;
+    -fx-background-radius: 3;
+    -fx-font-size: 11px;
+}
+
+/* VBox and HBox with padding */
+.vbox-container {
+    -fx-background-color: #FFF8E7; /* Creme */
+    -fx-padding: 20;
+}
+
+.hbox-container {
+    -fx-padding: 10;
+    -fx-spacing: 10;
+}
+
+/* ScrollPane Styles */
+.scroll-pane {
+    -fx-background-color: #FFF8E7; /* Creme */
+    -fx-border-color: #9C27B0; /* Purple border */
+    -fx-border-width: 1;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: #FFF8E7; /* Creme */
+}
+
+/* CheckBox and RadioButton Styles */
+.check-box, .radio-button {
+    -fx-text-fill: #424242;
+}
+
+.check-box .box, .radio-button .radio {
+    -fx-border-color: #9C27B0; /* Purple border */
+    -fx-border-width: 1.5;
+}
+
+.check-box:selected .box, .radio-button:selected .radio {
+    -fx-background-color: #4CAF50; /* Green when selected */
+    -fx-border-color: #4CAF50;
+}
+
+/* Spinner Styles */
+.spinner {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #9C27B0; /* Purple border */
+    -fx-border-width: 1.5;
+}
+
+/* About Page Specific Styles */
+.about-section {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #4CAF50; /* Green border */
+    -fx-border-width: 2;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 15;
+    -fx-spacing: 10;
+}
+
+.about-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6A1B9A; /* Purple */
+}
+
+.about-subtitle {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4CAF50; /* Green */
+    -fx-padding: 10 0 5 0;
+}
+
+.about-text {
+    -fx-font-size: 13px;
+    -fx-text-fill: #424242;
+    -fx-wrap-text: true;
+}
+
+.about-list-item {
+    -fx-font-size: 13px;
+    -fx-text-fill: #424242;
+    -fx-padding: 5 0 5 20;
+}
+
+/* Task List Styles */
+.task-list {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #9C27B0; /* Purple border */
+    -fx-border-width: 2;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.task-completed {
+    -fx-strikethrough: true;
+    -fx-text-fill: #757575; /* Gray for completed tasks */
+    -fx-opacity: 0.7;
+}
+
+/* Status Dot Styles */
+.status-dot {
+    -fx-fill: transparent;
+}
+
+.status-dot-pending {
+    -fx-fill: #F44336; /* Red */
+}
+
+.status-dot-in-progress {
+    -fx-fill: #FFC107; /* Yellow */
+}
+
+.status-dot-completed {
+    -fx-fill: #4CAF50; /* Green */
+}
+
